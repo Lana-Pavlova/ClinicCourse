@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClinicApp/ClinicApp.Wpf.csproj" Id="900b69cb-2094-45d5-a5c1-4c511489773d" />
+  <Project Path="ClinicLibrary/ClinicLibrary.csproj" />
+</Solution>
